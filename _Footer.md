@@ -1,0 +1,2 @@
+* [How to install SCR-Autopilot for macOS](https://github.com/scr-autopilot/scr-autopilot-mac/wiki/Installation)
+* [How to setup SCR-Autopilot for macOS](https://github.com/scr-autopilot/scr-autopilot-mac/wiki/Setup)
