@@ -5,6 +5,7 @@
 ```
 python3 
 ```
+_It's ``python3 ``! The space is necessary._
 3. Open the ``scr-autopilot-mac`` directory with a file explorer
 4. Drag & drop the ``main.py`` file into the Terminal
 5. Press RETURN on your keyboard
