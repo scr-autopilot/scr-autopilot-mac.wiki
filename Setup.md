@@ -3,7 +3,7 @@
 1. Open Terminal
 2. Only type this in the Terminal (don't press return!)
 ```
-python3
+python3 
 ```
 3. Open the ``scr-autopilot-mac`` directory with a file explorer
 4. Drag & drop the ``main.py`` file into the Terminal
